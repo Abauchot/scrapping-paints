@@ -1,0 +1,4 @@
+.env
+warhammer-paints.json
+node_modules/
+.DS_Store
